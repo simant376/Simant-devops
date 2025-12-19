@@ -9,7 +9,7 @@ terraform {
     resource_group_name  = "DoNotDeleteRg"
     storage_account_name = "donotdeletestorage5"
     container_name       = "tfstate"
-    key                  = "debs_dec.tfstate"
+    key                  = "sim_dec.tfstate"
   }
 }
 
